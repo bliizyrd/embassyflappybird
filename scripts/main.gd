@@ -33,12 +33,12 @@ func _ready() -> void:
 	
 
 func _process(_delta: float) -> void:
-	borders.position.x = player.position.x
+	borders.position.x = player.global_position.x
 	
 	if player.started and not game_over:
 		message_label.hide()
 
-	while next_pipe_x < player.position.x + SPAWN_AHEAD:
+	while next_pipe_x < player.global_position.x + SPAWN_AHEAD:
 		spawn_pipes(next_pipe_x)
 		next_pipe_x += spacing
 	#keep creating icicles until we've got enough infront of flappy bird
