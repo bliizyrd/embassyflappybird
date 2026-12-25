@@ -20,7 +20,7 @@ var can_restart = false
 var high_score = 0
 const SAVE_PATH = "user://highscore.save"
 
-@onready var player = $player
+@onready var player = $playerscene/player
 @onready var borders = $borders
 @onready var score_label = $UI/scorelabel
 @onready var message_label = $UI/messagelabel
@@ -32,7 +32,7 @@ func _ready() -> void:
 	update_score_label()
 	
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	borders.position.x = player.position.x
 	
 	if player.started and not game_over:
@@ -50,7 +50,7 @@ func _process(delta: float) -> void:
 	if can_restart and Input.is_action_just_pressed("jump"):
 		get_tree().reload_current_scene()
 
-func spawn_pipes(x:float) -> void:
+func spawn_pipes(x: float) -> void:
 	var pipes = pipes_scene.instantiate()
 	pipes.position = Vector2(x, randf_range(GAP_Y_MIN, GAP_X_MAX))
 	#randf picks a random decimal between the given values
@@ -63,6 +63,7 @@ func _on_scored() -> void:
 	if score > high_score:
 		high_score = score
 		FileAccess.open(SAVE_PATH, FileAccess.WRITE).store_32(high_score)
+	# makes it harder with every point, up to a limit so the player doesnt go insane
 	player.speed = min(250.0 + score * 5.0, 450.0)
 	spacing = max(600.0 - score * 6.0, 420)
 	update_score_label()
@@ -70,7 +71,7 @@ func _on_scored() -> void:
 
 func update_score_label() -> void:
 	score_label.text = "Score: %d\nBest: %d" % [score, high_score]
-	
+
 
 func _on_player_died() -> void:
 	game_over = true

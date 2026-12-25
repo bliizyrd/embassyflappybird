@@ -5,19 +5,20 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
 
-[node name="player" type="CharacterBody2D" unique_id=1479949502]
-motion_mode = 1
+[node name="playerscene" type="Node2D" unique_id=1055721799]
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=2072684262]
 script = ExtResource("1_g2els")
 
-[node name="playerbody" type="CollisionShape2D" parent="." unique_id=1669758167]
+[node name="playerbody" type="CollisionShape2D" parent="player" unique_id=1669758167]
 shape = SubResource("RectangleShape2D_g2els")
 
-[node name="playertexture" type="Sprite2D" parent="." unique_id=802643803]
+[node name="playertexture" type="Sprite2D" parent="player" unique_id=802643803]
 position = Vector2(-4.7683716e-07, 0)
 scale = Vector2(0.15624999, 0.15625)
 texture = ExtResource("1_3vyb7")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1529097704]
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1529097704]
 offset = Vector2(300, 0)
 limit_top = 0
 limit_bottom = 640

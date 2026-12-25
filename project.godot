@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="embassyflappybird"
+run/main_scene="uid://sx2q8rhoh2ls"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
