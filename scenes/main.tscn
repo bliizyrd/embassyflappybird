@@ -1,0 +1,42 @@
+[gd_scene format=4 uid="uid://sx2q8rhoh2ls"]
+
+[ext_resource type="Texture2D" uid="uid://ke3753r4iidb" path="res://icon.svg" id="1_o5qli"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0wfyh"]
+texture = ExtResource("1_o5qli")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_mevfj"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_0wfyh")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sgp6g"]
+size = Vector2(3000, 52)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o5qli"]
+size = Vector2(3000, 52)
+
+[node name="main" type="Node2D" unique_id=877104752]
+
+[node name="backgroundrepeat" type="Parallax2D" parent="." unique_id=1249926311]
+scroll_scale = Vector2(0.1, 1)
+repeat_size = Vector2(1152, 0)
+repeat_times = 3
+
+[node name="backgroundtiles" type="TileMapLayer" parent="backgroundrepeat" unique_id=320815247]
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAACAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAJAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAALAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAANAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAABAAkAAAAAAAAAAAACAAkAAAAAAAAAAAADAAkAAAAAAAAAAAAEAAkAAAAAAAAAAAAFAAkAAAAAAAAAAAAGAAkAAAAAAAAAAAAHAAkAAAAAAAAAAAAIAAkAAAAAAAAAAAAJAAkAAAAAAAAAAAAKAAkAAAAAAAAAAAALAAkAAAAAAAAAAAAMAAkAAAAAAAAAAAANAAkAAAAAAAAAAAAOAAkAAAAAAAAAAAAPAAkAAAAAAAAAAAAQAAkAAAAAAAAAAAARAAkAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_mevfj")
+
+[node name="borders" type="StaticBody2D" parent="." unique_id=638420199]
+
+[node name="floor" type="CollisionShape2D" parent="borders" unique_id=1861804100]
+position = Vector2(0, 614)
+shape = SubResource("RectangleShape2D_sgp6g")
+
+[node name="ceiling" type="CollisionShape2D" parent="borders" unique_id=900152527]
+position = Vector2(0, 32)
+shape = SubResource("RectangleShape2D_o5qli")
