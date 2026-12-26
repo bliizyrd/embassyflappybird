@@ -1,20 +1,7 @@
-[gd_scene format=4 uid="uid://sx2q8rhoh2ls"]
+[gd_scene format=3 uid="uid://sx2q8rhoh2ls"]
 
-[ext_resource type="Texture2D" uid="uid://ke3753r4iidb" path="res://icon.svg" id="1_o5qli"]
 [ext_resource type="Script" uid="uid://bsxd667rmuvx2" path="res://scripts/main.gd" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://dx8d1u3fxwn7r" path="res://scenes/player.tscn" id="2_0wfyh"]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0wfyh"]
-texture = ExtResource("1_o5qli")
-texture_region_size = Vector2i(64, 64)
-0:0/0 = 0
-1:0/0 = 0
-0:1/0 = 0
-1:1/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_mevfj"]
-tile_size = Vector2i(64, 64)
-sources/0 = SubResource("TileSetAtlasSource_0wfyh")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sgp6g"]
 size = Vector2(3000, 52)
@@ -25,14 +12,25 @@ size = Vector2(3000, 52)
 [node name="main" type="Node2D" unique_id=877104752]
 script = ExtResource("1_sugp2")
 
-[node name="backgroundrepeat" type="Parallax2D" parent="." unique_id=1249926311]
+[node name="skyrepeat" type="Parallax2D" parent="." unique_id=1249926311]
 scroll_scale = Vector2(0.1, 1)
 repeat_size = Vector2(1152, 0)
 repeat_times = 3
 
-[node name="backgroundtiles" type="TileMapLayer" parent="backgroundrepeat" unique_id=320815247]
-tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAACAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAJAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAALAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAANAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAABAAkAAAAAAAAAAAACAAkAAAAAAAAAAAADAAkAAAAAAAAAAAAEAAkAAAAAAAAAAAAFAAkAAAAAAAAAAAAGAAkAAAAAAAAAAAAHAAkAAAAAAAAAAAAIAAkAAAAAAAAAAAAJAAkAAAAAAAAAAAAKAAkAAAAAAAAAAAALAAkAAAAAAAAAAAAMAAkAAAAAAAAAAAANAAkAAAAAAAAAAAAOAAkAAAAAAAAAAAAPAAkAAAAAAAAAAAAQAAkAAAAAAAAAAAARAAkAAAAAAAAAAAA=")
-tile_set = SubResource("TileSet_mevfj")
+[node name="skyimage" type="Sprite2D" parent="skyrepeat" unique_id=1132668082]
+
+[node name="groundrepeat" type="Parallax2D" parent="." unique_id=1644309966]
+repeat_size = Vector2(1152, 0)
+repeat_times = 3
+
+[node name="groundimage" type="Sprite2D" parent="groundrepeat" unique_id=1408315420]
+
+[node name="mountainsrepeat" type="Parallax2D" parent="." unique_id=753471762]
+scroll_scale = Vector2(0.4, 1)
+repeat_size = Vector2(1152, 0)
+repeat_times = 3
+
+[node name="mountainsimage" type="Sprite2D" parent="mountainsrepeat" unique_id=934105238]
 
 [node name="borders" type="StaticBody2D" parent="." unique_id=638420199]
 
@@ -43,6 +41,10 @@ shape = SubResource("RectangleShape2D_sgp6g")
 [node name="ceiling" type="CollisionShape2D" parent="borders" unique_id=900152527]
 position = Vector2(0, 32)
 shape = SubResource("RectangleShape2D_o5qli")
+
+[node name="borderrepeat" type="Parallax2D" parent="." unique_id=1615178513]
+
+[node name="bordertiles" type="TileMapLayer" parent="borderrepeat" unique_id=427960731]
 
 [node name="playerscene" parent="." unique_id=1055721799 instance=ExtResource("2_0wfyh")]
 position = Vector2(128, 285)
