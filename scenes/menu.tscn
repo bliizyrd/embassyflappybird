@@ -4,6 +4,72 @@
 [ext_resource type="Texture2D" uid="uid://l1u12cnjue82" path="res://assets/sky.png" id="1_yqeox"]
 [ext_resource type="FontFile" uid="uid://bjtioi350u73v" path="res://assets/Jersey15-Regular.ttf" id="3_con2f"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mhnvy"]
+bg_color = Color(0.54486024, 0.7474879, 0.96827453, 1)
+border_width_left = 5
+border_width_top = 3
+border_width_right = 5
+border_width_bottom = 3
+border_color = Color(0.19434926, 0.19434929, 0.1943492, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 2
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 2
+shadow_color = Color(0, 0, 0, 0.32156864)
+shadow_size = 2
+shadow_offset = Vector2(-2, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g3eks"]
+bg_color = Color(0.4627451, 0.7254902, 0.9254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4ytvr"]
+bg_color = Color(0.54509807, 0.7490196, 0.96862745, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 2
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 2
+shadow_color = Color(0, 0, 0, 0.22352941)
+shadow_size = 2
+shadow_offset = Vector2(-2, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v86rl"]
+bg_color = Color(0.54509807, 0.7490196, 0.96862745, 1)
+border_width_left = 5
+border_width_top = 3
+border_width_right = 5
+border_width_bottom = 3
+border_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 2
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 2
+shadow_color = Color(0, 0, 0, 0.32156864)
+shadow_size = 2
+shadow_offset = Vector2(-2, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i6lef"]
+bg_color = Color(0.5764706, 0.78431374, 0.9411765, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_13sgg"]
+bg_color = Color(0.54509807, 0.7490196, 0.96862745, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 2
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 2
+shadow_color = Color(0, 0, 0, 0.22352941)
+shadow_size = 2
+shadow_offset = Vector2(-2, 3)
+
 [node name="menu" type="Control" unique_id=649136323]
 layout_mode = 3
 anchors_preset = 15
@@ -42,14 +108,21 @@ anchor_left = 0.45600003
 anchor_top = 0.25800002
 anchor_right = 0.544
 anchor_bottom = 0.35500002
-offset_left = 27.687988
-offset_top = 15.815994
-offset_right = -27.68805
-offset_bottom = -16.040009
+offset_left = -15.312012
+offset_top = 0.31599426
+offset_right = 15.311951
+offset_bottom = -0.54000854
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_pressed_color = Color(0.54509807, 0.7490196, 0.96862745, 1)
+theme_override_colors/font_hover_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_constants/outline_size = 5
 theme_override_fonts/font = ExtResource("3_con2f")
 theme_override_font_sizes/font_size = 54
+theme_override_styles/normal = SubResource("StyleBoxFlat_mhnvy")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g3eks")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4ytvr")
 text = "Start"
 
 [node name="quit" type="Button" parent="." unique_id=953741725]
@@ -61,12 +134,19 @@ anchor_right = 0.54
 anchor_bottom = 0.549
 offset_left = -12.919983
 offset_top = 0.75198364
-offset_right = 12.919983
+offset_right = 19.919983
 offset_bottom = -0.75201416
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_colors/font_pressed_color = Color(0.54509807, 0.7490196, 0.96862745, 1)
+theme_override_colors/font_hover_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_constants/outline_size = 5
 theme_override_fonts/font = ExtResource("3_con2f")
 theme_override_font_sizes/font_size = 54
+theme_override_styles/normal = SubResource("StyleBoxFlat_v86rl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_i6lef")
+theme_override_styles/hover = SubResource("StyleBoxFlat_13sgg")
 text = "Quit"
 
 [node name="name" type="Label" parent="." unique_id=64194626]
@@ -81,6 +161,12 @@ offset_top = -0.21600151
 offset_right = -0.51605225
 offset_bottom = -0.16000366
 grow_horizontal = 2
+theme_override_colors/font_color = Color(0.89492244, 0.89492244, 0.8949224, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 2
 theme_override_fonts/font = ExtResource("3_con2f")
 theme_override_font_sizes/font_size = 74
 text = "FlippyFlappy"
