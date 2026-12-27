@@ -33,7 +33,13 @@ LibreSprite - For creation of Sprites and Textures
 Sounds - Music taken from epidemic sound and SFX made by me in Jsfxr
 
 ## Run it locally
-1. Install Godot 4.8
-2. Clone the repository
-3. Open Godot, click import, and choose the project.godot file
-4. F5 to run!!! Boom.
+1. Download the zip file from this repository
+2. Extract the zip file
+3. Open godot
+4. Click import in the project manager
+5. Locate and select the 'project.godot' file.
+6. Open the imported project
+7. Press F5 to launch the game
+
+## AI DISCLOSURE
+NO AI WAS USED IN THE MAKING OF THIS GAME
