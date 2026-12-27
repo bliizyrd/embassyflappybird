@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://cic5itsumob3r"]
+
+[ext_resource type="Script" uid="uid://drj3r2e17jitu" path="res://scripts/menu.gd" id="1_vjb58"]
+[ext_resource type="Texture2D" uid="uid://l1u12cnjue82" path="res://assets/sky.png" id="1_yqeox"]
+[ext_resource type="FontFile" uid="uid://bjtioi350u73v" path="res://assets/Jersey15-Regular.ttf" id="3_con2f"]
+
+[node name="menu" type="Control" unique_id=649136323]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vjb58")
+
+[node name="sky" type="TextureRect" parent="." unique_id=1660845707]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_yqeox")
+expand_mode = 1
+
+[node name="mountains" type="TextureRect" parent="." unique_id=2000122585]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+stretch_mode = 2
+
+[node name="start" type="Button" parent="." unique_id=1647243305]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.45600003
+anchor_top = 0.25800002
+anchor_right = 0.544
+anchor_bottom = 0.35500002
+offset_left = 27.687988
+offset_top = 15.815994
+offset_right = -27.68805
+offset_bottom = -16.040009
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_con2f")
+theme_override_font_sizes/font_size = 54
+text = "Start"
+
+[node name="quit" type="Button" parent="." unique_id=953741725]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.46
+anchor_top = 0.45100003
+anchor_right = 0.54
+anchor_bottom = 0.549
+offset_left = -12.919983
+offset_top = 0.75198364
+offset_right = 12.919983
+offset_bottom = -0.75201416
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_con2f")
+theme_override_font_sizes/font_size = 54
+text = "Quit"
+
+[node name="name" type="Label" parent="." unique_id=64194626]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.342
+anchor_top = 0.042000003
+anchor_right = 0.65800005
+anchor_bottom = 0.17
+offset_left = 0.5159912
+offset_top = -0.21600151
+offset_right = -0.51605225
+offset_bottom = -0.16000366
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_con2f")
+theme_override_font_sizes/font_size = 74
+text = "FlippyFlappy"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]

@@ -22,6 +22,7 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("jump"):
 		velocity.y = FLAP_STRENGTH
 		started = true
+		$jumpsound.play()
 		
 	if not started:
 		return
@@ -41,3 +42,4 @@ func _physics_process(delta: float) -> void:
 func die() -> void:
 	alive = false
 	died.emit()
+	
