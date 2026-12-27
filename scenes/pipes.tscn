@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bqa38g3kvr840"]
 
 [ext_resource type="Script" uid="uid://cvnwkh0y3emf8" path="res://scripts/pipes.gd" id="1_3ahhd"]
-[ext_resource type="Texture2D" uid="uid://ke3753r4iidb" path="res://icon.svg" id="1_f17p0"]
+[ext_resource type="Texture2D" uid="uid://6ojdyikddo5s" path="res://assets/pipe.png" id="2_3ahhd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nj241"]
 size = Vector2(64, 400)
@@ -19,9 +19,10 @@ script = ExtResource("1_3ahhd")
 position = Vector2(0, -310)
 
 [node name="Sprite2D" type="Sprite2D" parent="toppipe" unique_id=1270249533]
-position = Vector2(0.5, 0)
-scale = Vector2(0.6328125, 3.1249998)
-texture = ExtResource("1_f17p0")
+position = Vector2(0.50000024, -2.999999)
+rotation = 3.1415927
+scale = Vector2(1.109375, 1.01)
+texture = ExtResource("2_3ahhd")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="toppipe" unique_id=2117838606]
 shape = SubResource("RectangleShape2D_nj241")
@@ -30,9 +31,9 @@ shape = SubResource("RectangleShape2D_nj241")
 position = Vector2(0, 618)
 
 [node name="Sprite2D" type="Sprite2D" parent="bottompipe" unique_id=946852977]
-position = Vector2(0.5, -307)
-scale = Vector2(0.5546875, 3.0468748)
-texture = ExtResource("1_f17p0")
+position = Vector2(3.5762787e-07, -307)
+scale = Vector2(0.96874994, 1.0000001)
+texture = ExtResource("2_3ahhd")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="bottompipe" unique_id=1519285299]
 position = Vector2(0, -310)

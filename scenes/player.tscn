@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dx8d1u3fxwn7r"]
 
-[ext_resource type="Texture2D" uid="uid://ke3753r4iidb" path="res://icon.svg" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://dgoufmsimepab" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://b872g13kh7xmy" path="res://assets/flappyfish.png" id="2_qhqgy"]
 [ext_resource type="AudioStream" uid="uid://b0p24xpnprod" path="res://assets/jump.wav" id="3_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
@@ -16,8 +16,8 @@ shape = SubResource("RectangleShape2D_g2els")
 
 [node name="playertexture" type="Sprite2D" parent="player" unique_id=802643803]
 position = Vector2(-4.7683716e-07, 0)
-scale = Vector2(0.15624999, 0.15625)
-texture = ExtResource("1_3vyb7")
+scale = Vector2(0.3125, 0.31249997)
+texture = ExtResource("2_qhqgy")
 
 [node name="Camera2D" type="Camera2D" parent="player" unique_id=1529097704]
 offset = Vector2(300, 0)
