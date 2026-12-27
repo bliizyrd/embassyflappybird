@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dx8d1u3fxwn7r" path="res://scenes/player.tscn" id="2_0wfyh"]
 [ext_resource type="Texture2D" uid="uid://l1u12cnjue82" path="res://assets/sky.png" id="2_jyhfs"]
 [ext_resource type="Texture2D" uid="uid://cy1e6hdtfcc7f" path="res://assets/ceiling and floor.png" id="2_sugp2"]
+[ext_resource type="Texture2D" uid="uid://dmn6nx10cj8l0" path="res://assets/mountains.png" id="3_tefeu"]
 [ext_resource type="FontFile" uid="uid://bjtioi350u73v" path="res://assets/Jersey15-Regular.ttf" id="5_tbgi4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sgp6g"]
@@ -26,10 +27,12 @@ texture = ExtResource("2_jyhfs")
 
 [node name="mountainsrepeat" type="Parallax2D" parent="." unique_id=753471762]
 scroll_scale = Vector2(0.4, 1)
+scroll_offset = Vector2(0, 448)
 repeat_size = Vector2(1152, 0)
 repeat_times = 3
 
 [node name="mountainsimage" type="Sprite2D" parent="mountainsrepeat" unique_id=934105238]
+texture = ExtResource("3_tefeu")
 
 [node name="groundrepeat" type="Parallax2D" parent="." unique_id=1644309966]
 scroll_offset = Vector2(0, 315)
